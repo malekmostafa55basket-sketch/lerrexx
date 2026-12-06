@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Camo Zip Jacket · Green",
+      "price_le": 600
+    },
+    {
+      "id": 2,
+      "name": "Camo Zip Jacket · Black",
+      "price_le": 600
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "code": "b339d967",
+      "created_at": "2026-12-06T13:13:06.455Z",
+      "product_id": 1,
+      "size": "M",
+      "name": "مالك مصطفى",
+      "phone": "+201033075443",
+      "address": "التجمع الجابري البنفسج عمارات عمارة 192",
+      "total_le": 600,
+      "status": "new"
+    }
+  ]
+}
